@@ -1,0 +1,619 @@
+{
+  "schema": "aevion.004c_local_lean_breakthrough.v2",
+  "timestamp_utc": "2026-12-25T03:00:40.311331+00:00",
+  "authority": "NONE",
+  "promotion": "HOLD",
+  "claim_ceiling": "NARROW_FINITE_CERTIFICATE_KERNEL_CHECK",
+  "lean_bin": "C:\\Users\\Scott\\.elan\\toolchains\\leanprover--lean4---v4.34.1\\bin\\lean.exe",
+  "lean_version": "4.34.1",
+  "source_dir": "C:\\aevion\\staging\\004c_lean_proven\\q_certs",
+  "source_receipt": "C:\\aevion\\staging\\004c_lean_proven\\004C_LOCAL_LEAN_RECEIPT.json",
+  "source_receipt_sha256": "e2208d34a03a6e64346738b70cdb5b7e5aea76254668c3b37d8be88cf6ea5451",
+  "q_certs_dir": "C:\\aevion\\staging\\004c_lean_proven_v2_20261225\\q_certs",
+  "timeout_sec": 180,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "certs_total": 41,
+  "certs_proven": 41,
+  "failures": [],
+  "patches": {
+    "LatticeGate_SU2_P3_J1p0_G2p0_Q.lean": {
+      "old_sha256": "a9b987440eb1572ed492e3ceeaf9451d514e6756c114867f7c0e85bbc2a62f1e",
+      "new_sha256": "5fab78b2b66a518003a4f95e5818e5aaceac7aa4a11ff0ad8d0e6ea867e2a465",
+      "patch": "insert `set_option maxRecDepth 10000` on its own line immediately before the `namespace` line",
+      "byte_offset_of_insert": 320,
+      "inserted_bytes": "set_option maxRecDepth 10000\r\n"
+    },
+    "LatticeGate_SU2_P3_J1p0_G3p0_Q.lean": {
+      "old_sha256": "6a56321c0aaba296fb7f74b09cecda805001f4fced39b8957ff9baa19ac33026",
+      "new_sha256": "a2d01fa9a347ce47331d1a137508dbd49c1d58cac8dd9d206c64c6add94532ed",
+      "patch": "insert `set_option maxRecDepth 10000` on its own line immediately before the `namespace` line",
+      "byte_offset_of_insert": 320,
+      "inserted_bytes": "set_option maxRecDepth 10000\r\n"
+    }
+  },
+  "certs": [
+    {
+      "q_file": "BornCert_01_fcc_l10_W_Ni_Q.lean",
+      "source_file": "BornCert_01_fcc_l10_W_Ni.lean",
+      "namespace": "BornCert.fcc_l10_W_Ni",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.fcc_l10_W_Ni.ldlt_exact' depends on axioms: [propext]\n'BornCert.fcc_l10_W_Ni.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.3
+    },
+    {
+      "q_file": "BornCert_02_bcc_tern_W_Cr_Ni_Q.lean",
+      "source_file": "BornCert_02_bcc_tern_W_Cr_Ni.lean",
+      "namespace": "BornCert.bcc_tern_W_Cr_Ni",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_W_Cr_Ni.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_W_Cr_Ni.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.48
+    },
+    {
+      "q_file": "BornCert_03_bcc_tern_Mo_Fe_Mn_Q.lean",
+      "source_file": "BornCert_03_bcc_tern_Mo_Fe_Mn.lean",
+      "namespace": "BornCert.bcc_tern_Mo_Fe_Mn",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_Mo_Fe_Mn.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_Mo_Fe_Mn.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.22
+    },
+    {
+      "q_file": "BornCert_04_bcc_tern_Mo_Cr_Ni_Q.lean",
+      "source_file": "BornCert_04_bcc_tern_Mo_Cr_Ni.lean",
+      "namespace": "BornCert.bcc_tern_Mo_Cr_Ni",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_Mo_Cr_Ni.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_Mo_Cr_Ni.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.12
+    },
+    {
+      "q_file": "BornCert_05_bcc_b2_V_W_Q.lean",
+      "source_file": "BornCert_05_bcc_b2_V_W.lean",
+      "namespace": "BornCert.bcc_b2_V_W",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_b2_V_W.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_b2_V_W.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.17
+    },
+    {
+      "q_file": "BornCert_06_fcc_l10_V_W_Q.lean",
+      "source_file": "BornCert_06_fcc_l10_V_W.lean",
+      "namespace": "BornCert.fcc_l10_V_W",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.fcc_l10_V_W.ldlt_exact' depends on axioms: [propext]\n'BornCert.fcc_l10_V_W.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.17
+    },
+    {
+      "q_file": "BornCert_07_bcc_tern_Mo_Cr_Fe_Q.lean",
+      "source_file": "BornCert_07_bcc_tern_Mo_Cr_Fe.lean",
+      "namespace": "BornCert.bcc_tern_Mo_Cr_Fe",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_Mo_Cr_Fe.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_Mo_Cr_Fe.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.28
+    },
+    {
+      "q_file": "BornCert_08_bcc_tern_Mo_W_Cr_Q.lean",
+      "source_file": "BornCert_08_bcc_tern_Mo_W_Cr.lean",
+      "namespace": "BornCert.bcc_tern_Mo_W_Cr",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_Mo_W_Cr.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_Mo_W_Cr.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.22
+    },
+    {
+      "q_file": "BornCert_09_bcc_b2_Mo_W_Q.lean",
+      "source_file": "BornCert_09_bcc_b2_Mo_W.lean",
+      "namespace": "BornCert.bcc_b2_Mo_W",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_b2_Mo_W.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_b2_Mo_W.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.22
+    },
+    {
+      "q_file": "BornCert_10_bcc_tern_Mo_Ni_Mn_Q.lean",
+      "source_file": "BornCert_10_bcc_tern_Mo_Ni_Mn.lean",
+      "namespace": "BornCert.bcc_tern_Mo_Ni_Mn",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_Mo_Ni_Mn.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_Mo_Ni_Mn.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.12
+    },
+    {
+      "q_file": "BornCert_11_fcc_l10_Mo_Fe_Q.lean",
+      "source_file": "BornCert_11_fcc_l10_Mo_Fe.lean",
+      "namespace": "BornCert.fcc_l10_Mo_Fe",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.fcc_l10_Mo_Fe.ldlt_exact' depends on axioms: [propext]\n'BornCert.fcc_l10_Mo_Fe.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.16
+    },
+    {
+      "q_file": "BornCert_12_bcc_tern_V_Mo_W_Q.lean",
+      "source_file": "BornCert_12_bcc_tern_V_Mo_W.lean",
+      "namespace": "BornCert.bcc_tern_V_Mo_W",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_V_Mo_W.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_V_Mo_W.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.22
+    },
+    {
+      "q_file": "BornCert_13_bcc_b2_Ta_Mn_Q.lean",
+      "source_file": "BornCert_13_bcc_b2_Ta_Mn.lean",
+      "namespace": "BornCert.bcc_b2_Ta_Mn",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_b2_Ta_Mn.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_b2_Ta_Mn.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.14
+    },
+    {
+      "q_file": "BornCert_14_fcc_l10_Ta_Mn_Q.lean",
+      "source_file": "BornCert_14_fcc_l10_Ta_Mn.lean",
+      "namespace": "BornCert.fcc_l10_Ta_Mn",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.fcc_l10_Ta_Mn.ldlt_exact' depends on axioms: [propext]\n'BornCert.fcc_l10_Ta_Mn.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.3
+    },
+    {
+      "q_file": "BornCert_15_bcc_tern_W_Ni_Mn_Q.lean",
+      "source_file": "BornCert_15_bcc_tern_W_Ni_Mn.lean",
+      "namespace": "BornCert.bcc_tern_W_Ni_Mn",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_W_Ni_Mn.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_W_Ni_Mn.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.39
+    },
+    {
+      "q_file": "BornCert_16_bcc_tern_Mo_W_Ni_Q.lean",
+      "source_file": "BornCert_16_bcc_tern_Mo_W_Ni.lean",
+      "namespace": "BornCert.bcc_tern_Mo_W_Ni",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_Mo_W_Ni.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_Mo_W_Ni.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.36
+    },
+    {
+      "q_file": "BornCert_17_bcc_tern_V_W_Mn_Q.lean",
+      "source_file": "BornCert_17_bcc_tern_V_W_Mn.lean",
+      "namespace": "BornCert.bcc_tern_V_W_Mn",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_V_W_Mn.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_V_W_Mn.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.27
+    },
+    {
+      "q_file": "BornCert_18_bcc_tern_V_W_Cr_Q.lean",
+      "source_file": "BornCert_18_bcc_tern_V_W_Cr.lean",
+      "namespace": "BornCert.bcc_tern_V_W_Cr",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_V_W_Cr.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_V_W_Cr.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.25
+    },
+    {
+      "q_file": "BornCert_19_bcc_tern_Mo_W_Fe_Q.lean",
+      "source_file": "BornCert_19_bcc_tern_Mo_W_Fe.lean",
+      "namespace": "BornCert.bcc_tern_Mo_W_Fe",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_Mo_W_Fe.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_Mo_W_Fe.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.23
+    },
+    {
+      "q_file": "BornCert_20_fcc_l10_Mo_Cr_Q.lean",
+      "source_file": "BornCert_20_fcc_l10_Mo_Cr.lean",
+      "namespace": "BornCert.fcc_l10_Mo_Cr",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.fcc_l10_Mo_Cr.ldlt_exact' depends on axioms: [propext]\n'BornCert.fcc_l10_Mo_Cr.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.16
+    },
+    {
+      "q_file": "BornCert_21_bcc_b2_Mo_Cr_Q.lean",
+      "source_file": "BornCert_21_bcc_b2_Mo_Cr.lean",
+      "namespace": "BornCert.bcc_b2_Mo_Cr",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_b2_Mo_Cr.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_b2_Mo_Cr.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.16
+    },
+    {
+      "q_file": "BornCert_22_bcc_tern_W_Al_Ni_Q.lean",
+      "source_file": "BornCert_22_bcc_tern_W_Al_Ni.lean",
+      "namespace": "BornCert.bcc_tern_W_Al_Ni",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_W_Al_Ni.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_W_Al_Ni.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.26
+    },
+    {
+      "q_file": "BornCert_23_bcc_b2_V_Mo_Q.lean",
+      "source_file": "BornCert_23_bcc_b2_V_Mo.lean",
+      "namespace": "BornCert.bcc_b2_V_Mo",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_b2_V_Mo.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_b2_V_Mo.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.22
+    },
+    {
+      "q_file": "BornCert_24_fcc_l10_V_Mo_Q.lean",
+      "source_file": "BornCert_24_fcc_l10_V_Mo.lean",
+      "namespace": "BornCert.fcc_l10_V_Mo",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.fcc_l10_V_Mo.ldlt_exact' depends on axioms: [propext]\n'BornCert.fcc_l10_V_Mo.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.56
+    },
+    {
+      "q_file": "BornCert_25_bcc_tern_Ta_Cr_Ni_Q.lean",
+      "source_file": "BornCert_25_bcc_tern_Ta_Cr_Ni.lean",
+      "namespace": "BornCert.bcc_tern_Ta_Cr_Ni",
+      "dim": 6,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'BornCert.bcc_tern_Ta_Cr_Ni.ldlt_exact' depends on axioms: [propext]\n'BornCert.bcc_tern_Ta_Cr_Ni.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.17
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J0p5_G1p5_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J0p5_G1p5.lean",
+      "namespace": "LatticeGate.SU2_P2_J0p5_G1p5",
+      "dim": 4,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J0p5_G1p5.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J0p5_G1p5.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 0.95
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J0p5_G2p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J0p5_G2p0.lean",
+      "namespace": "LatticeGate.SU2_P2_J0p5_G2p0",
+      "dim": 4,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J0p5_G2p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J0p5_G2p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 0.84
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J0p5_G3p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J0p5_G3p0.lean",
+      "namespace": "LatticeGate.SU2_P2_J0p5_G3p0",
+      "dim": 4,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J0p5_G3p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J0p5_G3p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 0.75
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J0p5_G4p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J0p5_G4p0.lean",
+      "namespace": "LatticeGate.SU2_P2_J0p5_G4p0",
+      "dim": 4,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J0p5_G4p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J0p5_G4p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 0.81
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J1p0_G1p5_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J1p0_G1p5.lean",
+      "namespace": "LatticeGate.SU2_P2_J1p0_G1p5",
+      "dim": 9,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J1p0_G1p5.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J1p0_G1p5.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.36
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J1p0_G2p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J1p0_G2p0.lean",
+      "namespace": "LatticeGate.SU2_P2_J1p0_G2p0",
+      "dim": 9,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J1p0_G2p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J1p0_G2p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.22
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J1p0_G3p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J1p0_G3p0.lean",
+      "namespace": "LatticeGate.SU2_P2_J1p0_G3p0",
+      "dim": 9,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J1p0_G3p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J1p0_G3p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.2
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J1p0_G4p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J1p0_G4p0.lean",
+      "namespace": "LatticeGate.SU2_P2_J1p0_G4p0",
+      "dim": 9,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J1p0_G4p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J1p0_G4p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.23
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J1p5_G1p5_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J1p5_G1p5.lean",
+      "namespace": "LatticeGate.SU2_P2_J1p5_G1p5",
+      "dim": 16,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J1p5_G1p5.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J1p5_G1p5.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 3.49
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J1p5_G2p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J1p5_G2p0.lean",
+      "namespace": "LatticeGate.SU2_P2_J1p5_G2p0",
+      "dim": 16,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J1p5_G2p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J1p5_G2p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 3.45
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J1p5_G3p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J1p5_G3p0.lean",
+      "namespace": "LatticeGate.SU2_P2_J1p5_G3p0",
+      "dim": 16,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J1p5_G3p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J1p5_G3p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 3.59
+    },
+    {
+      "q_file": "LatticeGate_SU2_P2_J1p5_G4p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P2_J1p5_G4p0.lean",
+      "namespace": "LatticeGate.SU2_P2_J1p5_G4p0",
+      "dim": 16,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P2_J1p5_G4p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P2_J1p5_G4p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 3.78
+    },
+    {
+      "q_file": "LatticeGate_SU2_P3_J0p5_G2p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P3_J0p5_G2p0.lean",
+      "namespace": "LatticeGate.SU2_P3_J0p5_G2p0",
+      "dim": 8,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P3_J0p5_G2p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P3_J0p5_G2p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.12
+    },
+    {
+      "q_file": "LatticeGate_SU2_P3_J0p5_G3p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P3_J0p5_G3p0.lean",
+      "namespace": "LatticeGate.SU2_P3_J0p5_G3p0",
+      "dim": 8,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P3_J0p5_G3p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P3_J0p5_G3p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 1.08
+    },
+    {
+      "q_file": "LatticeGate_SU2_P3_J1p0_G2p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P3_J1p0_G2p0.lean",
+      "namespace": "LatticeGate.SU2_P3_J1p0_G2p0",
+      "dim": 27,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P3_J1p0_G2p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P3_J1p0_G2p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 15.72,
+      "old_sha256": "a9b987440eb1572ed492e3ceeaf9451d514e6756c114867f7c0e85bbc2a62f1e",
+      "new_sha256": "5fab78b2b66a518003a4f95e5818e5aaceac7aa4a11ff0ad8d0e6ea867e2a465",
+      "patch": "insert `set_option maxRecDepth 10000` on its own line immediately before the `namespace` line"
+    },
+    {
+      "q_file": "LatticeGate_SU2_P3_J1p0_G3p0_Q.lean",
+      "source_file": "LatticeGate_SU2_P3_J1p0_G3p0.lean",
+      "namespace": "LatticeGate.SU2_P3_J1p0_G3p0",
+      "dim": 27,
+      "status": "PROVEN_CERT",
+      "rc": 0,
+      "axioms": [
+        "propext"
+      ],
+      "nonstandard_axioms": [],
+      "output": "'LatticeGate.SU2_P3_J1p0_G3p0.ldlt_exact' depends on axioms: [propext]\n'LatticeGate.SU2_P3_J1p0_G3p0.diag_pos' depends on axioms: [propext]\n",
+      "runtime_sec": 14.06,
+      "old_sha256": "6a56321c0aaba296fb7f74b09cecda805001f4fced39b8957ff9baa19ac33026",
+      "new_sha256": "a2d01fa9a347ce47331d1a137508dbd49c1d58cac8dd9d206c64c6add94532ed",
+      "patch": "insert `set_option maxRecDepth 10000` on its own line immediately before the `namespace` line"
+    }
+  ]
+}

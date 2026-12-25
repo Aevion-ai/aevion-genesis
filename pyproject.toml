@@ -1,0 +1,49 @@
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = [
+  ".git",
+  ".venv",
+  ".venv-benchmark",
+  ".venv*",
+  "**/node_modules",
+  "lean-proofs",
+  "tests",
+  "docs",
+  "04_LOCAL_MODEL_QUEUE",
+  "aevion-slm-forensics",
+  "src/aevion_stack/legacy_bundle",
+  "apps/aevion-command-nexus/node_modules",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = [
+  "E402",
+  "E501",
+  "E701",
+  "E702",
+  "E741",
+  "W291",
+  "W293",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aevion-cobol-cert"
+version = "0.1.0"
+description = "Aevion COBOL copybook layout and COMP-3 Lean-certified verifier"
+requires-python = ">=3.12"
+authors = [{ name = "Aevion LLC" }]
+
+[project.scripts]
+aevion-cobol-cert = "aevion_cobol_cert.cli:main"
+aevion-pqc-cert = "aevion_pqc_cert.cli:main"
+aevion-server = "aevion_server:main"
+
+[tool.setuptools]
+packages = ["aevion_cobol_cert", "aevion_pqc_cert"]
+py-modules = ["aevion_server", "aevion_lean_auditor"]
